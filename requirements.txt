@@ -1,3 +1,6 @@
-streamlit>=1.35
-pandas
-plotly
+# streamlit: crea la página web (formularios, selectores y tablas)
+streamlit==1.39.0
+# pandas: convierte el resultado de la consulta SQL en una tabla
+pandas==2.2.3
+# plotly: dibuja el mapa de México con los nodos y las rutas
+plotly==5.24.1
